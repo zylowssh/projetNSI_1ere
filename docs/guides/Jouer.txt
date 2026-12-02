@@ -1,0 +1,41 @@
+Echoes of the Hollow
+
+Sur Windows 64 bits, extrais le dossier complet de l’archive, puis ouvre Play.cmd. Python et Pygame sont inclus.
+
+Choisis « Jouer », un chapitre, puis une difficulté. Atteins le générique de l’une des fins du premier chapitre pour ouvrir le second sur ce PC. Dans le deuxième chapitre, vise le sol et clique pour lancer une bouteille. Si la jauge de détection monte, mets-toi à couvert avant qu’elle ne soit pleine.
+
+Pour essayer directement le jardin du premier chapitre, ouvre tools\Jardin.cmd. Ce raccourci te donne les trois clés du sous-sol et permet de poursuivre en forêt.
+
+Dans Paramètres → Langue, choisis Français, English ou Русский et clique sur Sauvegarder.
+
+En simple, les zombies réagissent en deux secondes, courent moins vite et laissent plus de temps pour trouver des réserves. Le sous-sol contient déjà des chiffons et des allumettes. La forêt affiche des pistes continues. En normale, la réaction prend une seconde et les traces sont espacées. En difficile, la réaction prend une demi-seconde, les sols et les murs du sous-sol sont uniformément gris et la fabrication demande plus de composants.
+
+Dans le labyrinthe, récupère les trois clés en laiton et rejoins la grille sur un bord de la carte. Chaque clé ramassée scintille et rejoint son compteur. La grille ouverte mène au jardin.
+
+Les portes de service du sous-sol ouvrent des raccourcis entre les galeries. Approche-toi et appuie sur E pour les ouvrir ou les refermer.
+
+Déplace-toi avec ZQSD ou les flèches. Pour utiliser WASD, ouvre Paramètres → Contrôles, choisis WASD et clique sur Sauvegarder. Maintiens Maj pour courir. Maintiens le clic droit pour viser le curseur tout en te déplaçant. La caméra se décale légèrement vers le curseur.
+
+Choisis une poche avec la molette ou les touches 1 à 5. Le clic gauche utilise son contenu. Le spray agit à courte portée dans la direction de la lampe. Une bouteille se brise contre un obstacle et attire les zombies à proximité.
+
+Tab ou I ouvre l’inventaire et suspend la partie. La colonne Fabrication affiche les quantités nécessaires. En simple et normale, un chiffon, une bouteille et des allumettes donnent un cocktail Molotov. Un chiffon et une bouteille donnent un bandage antiseptique. En difficile, compte deux chiffons par recette et deux bouteilles pour le cocktail. Le clic gauche lance le cocktail. Le feu dure cinq secondes et neutralise un ennemi qui y reste plus de deux secondes. Un bandage restaure un cœur.
+
+Trois zombies patrouillent dans chacun des deux premiers niveaux. Le point d’interrogation t’avertit juste avant la poursuite. Le contact coûte un cœur et te laisse 2,5 secondes pour t’éloigner. Les traqueurs de la forêt courent plus vite et cherchent plus longtemps autour de ta dernière position connue. Le sprint permet de les distancer et les arbres coupent leur ligne de vue.
+
+Les documents sont posés dans le décor. Approche-toi et appuie sur E pour lire à ton rythme. E, Échap ou le bouton Refermer ramènent au jeu. Les feuillets restent sur place. Les manivelles s’actionnent en maintenant E. Si E sert déjà à te déplacer, l’invite à l’écran affiche la touche libre choisie par le jeu.
+
+Tu as au maximum deux cœurs. Si un traqueur t’agrippe, appuie et relâche E pour remplir le contour blanc avant la fin du délai. Plus la jauge se remplit, plus elle se vide vite. En difficile, chaque pression la remplit un peu moins et le délai est plus court. Si tu te dégages, tu conserves tes cœurs et as un court répit pour courir. La morsure est fatale si le délai expire. La touche du QTE est toujours E.
+
+Dans le jardin, fouille les bâtiments et les petites caches en retrait du sentier. Un buisson te cache des zombies et réduit ta visibilité. Tu avances à demi-vitesse dans ses feuilles et pendant une seconde en ressortant. Si un piège se referme sur ta jambe, appuie et relâche E pour remplir le contour blanc en 2,5 secondes. Si tu rates le QTE, tu peux repartir à pied. Utilise un bandage pour retrouver le sprint. Tu tombes après un quart de seconde sur le sol qui s’effrite.
+
+Maintiens la touche d’interaction pendant 1,3 seconde pour démarrer un générateur en simple ou en normale, ou 2,1 secondes en difficile.
+
+La forêt change à chaque nouvelle partie. Les mares, les clairières et le vieux puits servent de repères. Au puits, les traces de terre continuent vers la maison aux volets bleus. Une autre piste mène au barrage de police. Les petits bâtiments ont des portes traversantes et certains abritent du ravitaillement.
+
+Dans la Maison des Saules, E permet d’entrer dans une armoire puis d’en ressortir. L’habitant entend courir à proximité. Une fois caché, attends qu’il reprenne sa ronde. Le spray, les bouteilles et le feu agissent aussi sur lui.
+
+Une chute te ramène dans le même sous-sol avec tes clés. Les passages permettent de refaire le trajet à pied. Tu gardes ton inventaire et les générateurs déjà activés.
+
+Échap ouvre la pause. Continuer reprend la partie et Recommencer génère un nouveau labyrinthe. Espace passe le titre du niveau.
+
+En cas d’erreur au démarrage, le détail figure dans game.log, à côté de Play.cmd.

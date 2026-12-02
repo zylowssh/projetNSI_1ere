@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Willow tree and hollow logo concept">
+  <defs><circle id="leaf" r="3" fill="currentColor"/></defs>
+  <path d="M50 19c-3 20 1 34-4 61M50 48c-10 2-16 9-20 23M50 55c10 1 16 9 20 20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  <g opacity=".9">
+    <use href="#leaf" x="29" y="30"/><use href="#leaf" x="39" y="24"/><use href="#leaf" x="52" y="20"/><use href="#leaf" x="65" y="25"/><use href="#leaf" x="75" y="34"/>
+    <use href="#leaf" x="25" y="42"/><use href="#leaf" x="35" y="39"/><use href="#leaf" x="65" y="39"/><use href="#leaf" x="77" y="44"/>
+    <use href="#leaf" x="30" y="53"/><use href="#leaf" x="39" y="50"/><use href="#leaf" x="61" y="51"/><use href="#leaf" x="71" y="55"/>
+  </g>
+  <path d="M45 79c2-8 8-10 10 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+</svg>

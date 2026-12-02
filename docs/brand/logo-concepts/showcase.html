@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Echoes of the Hollow — Logo concepts</title>
+  <style>
+    :root { --ink:#efe7d8; --paper:#19131e; --panel:#2b2030; --accent:#c49b74; }
+    * { box-sizing:border-box; } body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 Georgia,serif; }
+    main { max-width:1180px; margin:auto; padding:72px 28px; } h1 { font-size:clamp(2.2rem,7vw,5.4rem); margin:0; letter-spacing:.04em; } .eyebrow { color:var(--accent); font:600 .72rem/1.4 ui-monospace,monospace; letter-spacing:.18em; text-transform:uppercase; }
+    .intro { max-width:680px; color:#c7bac1; margin:24px 0 50px; } .swatches { display:flex; gap:10px; margin:26px 0 50px; } button { width:38px; height:38px; border-radius:50%; border:2px solid #806c79; cursor:pointer; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; } article { background:var(--panel); padding:30px; border:1px solid #4b3e50; transition:transform .25s,border-color .25s; } article:hover { transform:translateY(-6px); border-color:var(--accent); }
+    .mark { height:220px; display:grid; place-items:center; color:var(--ink); background:radial-gradient(circle at 50% 45%,#443342,transparent 65%); } .mark img { width:150px; height:150px; }
+    h2 { font-size:1.25rem; margin:24px 0 4px; text-transform:uppercase; letter-spacing:.08em; } h3 { color:var(--accent); font:600 .68rem/1.4 ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; margin:0 0 14px; } p { color:#c7bac1; margin:0; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Identity exploration · survival horror</p>
+    <h1>Echoes of the Hollow</h1>
+    <p class="intro">Six deliberately different directions built around memory, containment, the garden gate, and the hospital’s quiet dread. Use the colour circles to preview each mark in a different mood; every SVG is scalable and uses <code>currentColor</code>.</p>
+    <div class="swatches" aria-label="Colour themes">
+      <button title="Ivory" style="background:#efe7d8" onclick="document.documentElement.style.setProperty('--ink','#efe7d8')"></button>
+      <button title="Pale blue" style="background:#a9ced8" onclick="document.documentElement.style.setProperty('--ink','#a9ced8')"></button>
+      <button title="Muted gold" style="background:#c49b74" onclick="document.documentElement.style.setProperty('--ink','#c49b74')"></button>
+      <button title="Blood rose" style="background:#c66f78" onclick="document.documentElement.style.setProperty('--ink','#c66f78')"></button>
+    </div>
+    <section class="grid">
+      <article><div class="mark"><img src="01-echo.svg" alt="Broken echo rings"></div><h2>Echo</h2><h3>Pure geometry</h3><p>Broken rings collapse around a remembered centre: clean, ominous, and strong at tiny sizes.</p></article>
+      <article><div class="mark"><img src="02-hollow-dot.svg" alt="Dot matrix hollow"></div><h2>Hollow</h2><h3>Dot matrix</h3><p>A void assembled from unstable points, with a small doorway buried in the middle.</p></article>
+      <article><div class="mark"><img src="03-corridor.svg" alt="Perspective corridor"></div><h2>Corridor</h2><h3>Line system</h3><p>A clinical corridor converges on a single watcher: the hospital without literal horror imagery.</p></article>
+      <article><div class="mark"><img src="04-willow.svg" alt="Willow and hollow"></div><h2>Willow</h2><h3>Dots + organic form</h3><p>The garden’s shelter and threat, balancing a delicate canopy against a split, root-like core.</p></article>
+      <article><div class="mark"><img src="05-gate.svg" alt="Hospital garden gate"></div><h2>Gate</h2><h3>Lines + geometry</h3><p>The chapter’s key objective becomes a restrained, institutional threshold.</p></article>
+      <article><div class="mark"><img src="06-signal.svg" alt="Distress signal"></div><h2>Signal</h2><h3>Layered network</h3><p>Interrupted waves and nodes suggest a survivor’s signal breaking through interference.</p></article>
+    </section>
+  </main>
+</body>
+</html>

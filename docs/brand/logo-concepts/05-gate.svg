@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Garden gate logo concept">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 78V31l12-12 18 15 18-15 12 12v47" stroke-width="4"/>
+    <path d="M32 78V42l18 14 18-14v36" stroke-width="3"/>
+    <path d="M20 78h60M25 70h50M29 25l21 17 21-17" stroke-width="2" opacity=".72"/>
+    <path d="M45 56v22M55 56v22" stroke-width="2"/>
+  </g>
+  <circle cx="50" cy="47" r="3.5" fill="currentColor"/>
+</svg>

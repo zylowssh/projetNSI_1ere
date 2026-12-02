@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Corridor line logo concept">
+  <g fill="none" stroke="currentColor" stroke-linejoin="round">
+    <path d="M18 82 35 18h30l17 64" stroke-width="4"/>
+    <path d="M26 82 39 30h22l13 52M35 82l8-39h14l8 39" stroke-width="2.4" opacity=".78"/>
+    <path d="M18 82h64M26 70h48M31 56h38" stroke-width="2" opacity=".62"/>
+    <path d="M43 82V56h14v26" stroke-width="3"/>
+  </g>
+  <circle cx="50" cy="48" r="3.5" fill="currentColor"/>
+</svg>

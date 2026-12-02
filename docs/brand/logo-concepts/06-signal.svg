@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Distress signal logo concept">
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+    <path d="M19 67c11-1 13-24 24-24s10 24 20 24 12-24 18-24" stroke-width="3"/>
+    <path d="M19 78c12-1 13-13 23-13s12 13 20 13 12-13 19-13" stroke-width="2" opacity=".6"/>
+    <path d="M27 31c8-11 19-15 30-11 10 3 17 11 20 21" stroke-width="2.5" opacity=".72"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="19" cy="67" r="3"/><circle cx="43" cy="43" r="4.5"/><circle cx="63" cy="67" r="4"/><circle cx="81" cy="43" r="3"/>
+    <circle cx="42" cy="65" r="2.5" opacity=".65"/><circle cx="62" cy="65" r="2.5" opacity=".65"/>
+  </g>
+</svg>

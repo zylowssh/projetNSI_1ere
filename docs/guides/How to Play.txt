@@ -1,0 +1,31 @@
+Echoes of the Hollow
+
+Extract the whole ZIP, then open Play.cmd. The 64-bit Windows build includes Python and Pygame.
+
+To switch to English, open Paramètres → Langue, select English, then click Sauvegarder. Choose Play, a chapter and a difficulty. Reach the credits of any Chapter I story ending to unlock Chapter II on this PC. In Chapter II, aim at the ground and click to throw a bottle. If the detection meter starts to fill, break line of sight before it reaches the top.
+
+tools\Jardin.cmd starts in the garden of Chapter I with all three basement keys.
+
+On Easy, zombies take two seconds to react and move more slowly. There are more supplies on each level, including rags and matches in the basement. Forest trails are continuous. On Normal, zombies react in one second and traces appear in short patches. On Hard, zombies react in half a second, the basement walls and floors are uniformly grey, and crafting uses more materials.
+
+Use ZQSD or the arrow keys to move. Switch to WASD under Settings → Controls. Hold Shift to sprint. Hold the right mouse button to keep aiming at the cursor while moving. The camera nudges towards the cursor.
+
+Find the three brass keys and reach the gate at the edge of the basement maze. Touch nearby supplies to pick them up. Use E to open and close service doors.
+
+Approach a note and press E to read it. Press E or Esc to close it. You can read the same note again. Hold E to start a generator. If E is bound to movement, the game displays a free key instead.
+
+Tab or I opens the inventory. Use the mouse wheel or 1–5 to select an item, then left-click to use it. Spray slows enemies at short range. A thrown bottle breaks against a wall and draws nearby enemies to the noise. These effects also work on the resident of the Willow House.
+
+The crafting panel lists the required quantities. On Easy and Normal, a rag and a bottle make an antiseptic bandage. Add matches to make a Molotov cocktail. Hard recipes take two rags, and the cocktail also takes two bottles. A bandage restores one heart. A Molotov burns for five seconds and takes out enemies that stay in the flames for over two seconds.
+
+Look for supplies in buildings and in caches beside the garden trail. Bushes conceal you and slow your movement. If a trap catches your leg, tap E to fill the white outline within 2.5 seconds. If you miss the QTE, you can walk away and use a bandage to sprint again. A quarter of a second on crumbling ground sends you back to the same basement with your keys and supplies. Generators stay active when you return.
+
+Hold the interaction key for 1.3 seconds to start a generator on Easy or Normal, or 2.1 seconds on Hard.
+
+The forest layout changes every game. At the old stone well, follow the dirt tracks towards the house with blue shutters. Another trail leads to the police roadblock. The small buildings have entrances you can walk through, and some have supplies. Press E to hide in a wardrobe in the Willow House. Wait for the resident to resume his patrol.
+
+You have at most two hearts. If a forest stalker grabs you, tap E to fill the white outline before time runs out. The fuller it gets, the faster it drains. On Hard, each tap fills less and the deadline is shorter. Breaking free preserves your health. The bite is fatal if time runs out.
+
+Esc pauses the game. Resume returns to play. Restart starts a fresh run on the same difficulty. Space skips the level title.
+
+If the game fails to start, see game.log next to Play.cmd.
